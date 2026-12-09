@@ -1,39 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css"> 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Golden Crumb Bakery &amp; Café | About Us</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header id="top">
-    <h1>Golden Crumb Bakery &amp; Café</h1>
-    <p>About Us</p>
-
-    <button id="theme-toggle" type="button">Switch to Evening 🌙</button> 
-
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="about.html" aria-current="page">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="header-bar">
+      <h1>Golden Crumb Bakery &amp; Café</h1>
+      <div class="header-buttons">
+        <button id="theme-toggle" type="button">Switch to Evening 🌙</button>
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+      </div>
+    </div>
+    <p class="tagline">About Us</p>
+    <nav aria-label="Main navigation" id="main-nav"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html" aria-current="page">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section>
       <h2>Our Story</h2>
-      <p>This section will tell the story of how the bakery-café began, who founded it, and why baking and community matter to us.</p>
+      <p>Golden Crumb started as a weekend stall at the farmers market and grew into a corner bakery-café. Our founder believed good bread brings people together, and that idea still guides everything we bake.</p>
     </section>
 
     <section>
       <h2>Our Mission</h2>
-      <p>This section will explain our mission and goals, such as using local ingredients and creating a welcoming gathering place.</p>
+      <p>We bake with local ingredients and aim to be a welcoming gathering place for the whole neighborhood.</p>
       <h3>Our Values</h3>
-      <ol>
+      <ol class="plain">
         <li>Quality ingredients</li>
         <li>Friendly service</li>
         <li>Community involvement</li>
@@ -42,30 +39,23 @@
 
     <section>
       <h2>Meet the Team</h2>
-      <p>This section will introduce our bakers, baristas, and staff with a short bio for each person.</p>
-      <article>
-        <h3>Head Baker (Placeholder Name)</h3>
-        <p>A short biography will go here, including experience and favorite things to bake.</p>
-      </article>
-      <article>
-        <h3>Lead Barista (Placeholder Name)</h3>
-        <p>A short biography will go here, including coffee expertise and signature drinks.</p>
-      </article>
+      <div class="cards">
+        <article>
+          <h3>Head Baker (Placeholder Name)</h3>
+          <p>Twelve years of baking experience. Favorite bake: the overnight sourdough.</p>
+        </article>
+        <article>
+          <h3>Lead Barista (Placeholder Name)</h3>
+          <p>Coffee expert and creator of our signature maple latte.</p>
+        </article>
+      </div>
     </section>
-
-    <p><a href="#top">Back to top</a></p>
+    <p class="back-top"><a href="#top">Back to top</a></p>
   </main>
 
   <footer>
     <p>&copy; 2026 Golden Crumb Bakery &amp; Café (a hypothetical business created for a class assignment).</p>
-    <nav aria-label="Footer navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html" aria-current="page">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </footer>
 
   <script src="script.js"></script>

@@ -1,88 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Golden Crumb Bakery &amp; Café | Home</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
-
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header id="top">
-    <h1>Golden Crumb Bakery &amp; Café</h1>
-    <p>Fresh bread, warm pastries, and good coffee for our community.</p>
-
-     <button id="theme-toggle" type="button">Switch to Evening</button>
-
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="header-bar">
+      <h1>Golden Crumb Bakery &amp; Café</h1>
+      <div class="header-buttons">
+        <button id="theme-toggle" type="button">Switch to Evening 🌙</button>
+        <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+      </div>
+    </div>
+    <p class="tagline">Fresh bread, warm pastries, and good coffee for our community.</p>
+    <nav aria-label="Main navigation" id="main-nav"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </header>
 
   <main id="main-content">
-    <section>
-      <h2>Welcome</h2>
-      <p>This section will feature a short welcome message that introduces the bakery-café, what makes it special, and what visitors can expect when they stop by.</p>
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Welcome</h2>
+        <p>Golden Crumb is a neighborhood bakery and café where everything is baked in small batches before sunrise. Stop in for a warm loaf, a flaky pastry, or a cup of coffee and a quiet table.</p>
+        <p><a class="button" href="menu.html">See the full menu</a></p>
+      </div>
       <figure>
         <img src="images/bakery.svg" alt="Illustration of a golden loaf of bread next to a steaming cup of coffee" width="400" height="300">
-        <figcaption>Placeholder image: this will be replaced with a photo of our storefront or signature bread.</figcaption>
+        <figcaption>A fresh loaf and a hot cup of coffee: the Golden Crumb morning.</figcaption>
       </figure>
     </section>
 
     <section>
       <h2>Featured Items</h2>
-      <p>This section will highlight a few seasonal or best-selling items with short descriptions. Sample items are listed below.</p>
-      <ul>
-        <li>Sourdough loaf</li>
-        <li>Butter croissant</li>
-        <li>Cinnamon roll</li>
-        <li>Cold brew coffee</li>
+      <ul class="cards">
+        <li><h3>Sourdough loaf</h3><p>Tangy, crusty, and fermented for 24 hours.</p></li>
+        <li><h3>Butter croissant</h3><p>Flaky layers, baked fresh every morning.</p></li>
+        <li><h3>Cinnamon roll</h3><p>Soft, warm, and topped with sweet glaze.</p></li>
+        <li><h3>Cold brew coffee</h3><p>Steeped slowly for a smooth, rich flavor.</p></li>
       </ul>
-      <p><a href="menu.html">See the full menu</a></p>
     </section>
 
     <section id="hours">
       <h2>Hours &amp; Location</h2>
-      <p>This section will list the café's weekly opening hours and street address so customers know when and where to visit.</p>
-      <h3>Opening Hours</h3>
-      <ul>
-        <li>Monday – Friday: 7:00 AM – 6:00 PM</li>
-        <li>Saturday: 8:00 AM – 4:00 PM</li>
-        <li>Sunday: Closed</li>
-      </ul>
-      <h3>Address</h3>
-      <address>
-        123 Main Street<br>
-        Anytown, USA 00000
-      </address>
+      <div class="two-col">
+        <div>
+          <h3>Opening Hours</h3>
+          <ul class="plain">
+            <li>Monday – Friday: 7:00 AM – 6:00 PM</li>
+            <li>Saturday: 8:00 AM – 4:00 PM</li>
+            <li>Sunday: Closed</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Address</h3>
+          <address>123 Main Street<br>Anytown, USA 00000</address>
+        </div>
+      </div>
     </section>
 
-    <aside>
+    <aside class="notice">
       <h2>Announcements</h2>
-      <p>This section will share news such as holiday hours, new menu items, and upcoming events like baking workshops.</p>
+      <p>Holiday hours start December 20. Join our baking workshop on the first Saturday of every month. Sign up at the counter.</p>
     </aside>
-
-    <p><a href="#top">Back to top</a></p>
+    <p class="back-top"><a href="#top">Back to top</a></p>
   </main>
 
   <footer>
     <p>&copy; 2026 Golden Crumb Bakery &amp; Café (a hypothetical business created for a class assignment).</p>
-    <nav aria-label="Footer navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <nav aria-label="Footer navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </footer>
 
-   <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
